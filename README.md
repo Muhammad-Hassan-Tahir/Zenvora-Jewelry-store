@@ -1,3 +1,4 @@
+
 # Zenvora — Full-Stack MERN Jewelry Ecommerce Platform
 
 A deploy-ready React + Node.js + Express + MongoDB ecommerce application for **Zenvora Jewelry**, featuring JWT authentication, atomic inventory checkout, customer email confirmation (registration verification, order confirmation, and order status notifications via Nodemailer), and an Admin Studio with live email logs.
@@ -76,3 +77,7 @@ On first startup with an empty database, the server seeds categories, 8 curated 
   docker build -t zenvora-store .
   docker run -p 5000:5000 --env-file .env zenvora-store
   ```
+=======
+# Zenvora-Jewelry-store
+ZENVORA is a full-stack e-commerce web application featuring a modern shopping experience, secure user authentication, product management, shopping cart, wishlist, order processing, and an admin dashboard. Built with modern web technologies, focusing on scalability, performance, and responsive design. Full-Stack E-Commerce Web Application
+
